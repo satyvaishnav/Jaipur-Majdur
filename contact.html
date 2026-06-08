@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Me — Leboure</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <a class="skip" href="#main">सामग्री पर जाएँ</a>
+    <header class="site-header">
+        <div class="container">
+            <div class="brand">
+                <img src="assets/images/logo.svg" alt="Jaipur Majdur logo" class="logo">
+                <p class="tag">घर से गाड़ी तक — सब काम</p>
+            </div>
+            <nav class="nav">
+                <a href="index.html#about">About</a>
+                <a href="index.html#services">Services</a>
+                <a href="index.html#workers">Workers</a>
+                <a href="booking.html">Booking</a>
+                <a href="contact.html">Contact Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Contact Me — Let's connect with Jaipur Majdur</h2>
+                    <p>Full support team, booking help and answers to your service questions. Reach out for urgent local
+                        work, partner requests, or general enquiries.</p>
+                    <p><a class="btn" href="#contact-details">View Contact Info</a></p>
+                </div>
+                <div class="hero-image"><img src="assets/images/hawa-mahal-bg.jpg" alt="Contact Jaipur Majdur"></div>
+            </div>
+        </section>
+
+        <section id="contact-details" class="section container">
+            <h3>Contact Details</h3>
+            <p>We are here to help you book trusted local workers and solve everyday household or small business tasks.
+            </p>
+            <div class="grid services-grid">
+                <article class="card">
+                    <h4>Phone</h4>
+                    <p>Call or WhatsApp us at</p>
+                    <p><strong><a href="tel:+911234567890">+91 12345 67890</a></strong></p>
+                </article>
+                <article class="card">
+                    <h4>Email</h4>
+                    <p>Send your booking request, inquiry or feedback to</p>
+                    <p><strong><a href="mailto:info@jaipurmajdur.com">info@jaipurmajdur.com</a></strong></p>
+                </article>
+                <article class="card">
+                    <h4>Service Area</h4>
+                    <p>Jaipur city and nearby neighborhoods across Rajasthan.</p>
+                    <p>Fast local service for homes, offices and small businesses.</p>
+                </article>
+                <article class="card">
+                    <h4>Office Hours</h4>
+                    <p>Monday – Saturday</p>
+                    <p><strong>9:00 AM – 8:00 PM</strong></p>
+                </article>
+                <article class="card">
+                    <h4>Head Office</h4>
+                    <p>JLN Marg, Jaipur</p>
+                    <p>Local coordination center for worker dispatch and support.</p>
+                </article>
+                <article class="card">
+                    <h4>Support</h4>
+                    <p>For booking updates, worker verification and safety support, contact our operations team.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section container">
+            <h3>Send a Message</h3>
+            <p>Fill out the form below and we will respond within 24 hours. For urgent help, call or WhatsApp us
+                directly.</p>
+            <div id="person-info" class="card" style="display:none; margin-bottom:18px;">
+                <h4 id="pi-name"></h4>
+                <p id="pi-role"></p>
+                <p id="pi-address"></p>
+                <p>Experience: <span id="pi-exp"></span></p>
+                <p>Phone: <a id="pi-phone" href="#"></a></p>
+            </div>
+            <form class="contact-form" action="#" method="post"
+                onsubmit="alert('Form submitted (demo)'); return false;">
+                <label>
+                    <span>Name</span>
+                    <input type="text" name="name" required>
+                </label>
+                <label>
+                    <span>Phone</span>
+                    <input type="tel" name="phone" required>
+                </label>
+                <label>
+                    <span>Email</span>
+                    <input type="email" name="email" required>
+                </label>
+                <label>
+                    <span>Service Required</span>
+                    <input type="text" name="service" placeholder="Car Wash, Plumber, Cleaning..." required>
+                </label>
+                <label>
+                    <span>Preferred Date</span>
+                    <input type="date" name="date">
+                </label>
+                <label>
+                    <span>Message</span>
+                    <textarea name="message" rows="5" required></textarea>
+                </label>
+                <div>
+                    <button class="btn" type="submit">Send Inquiry</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-section">
+                <a href="index.html#main" class="footer-logo">Leboure</a>
+                <p>Jaipur Majdur connects local workers with homes and businesses across Jaipur.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#workers">Workers</a></li>
+                    <li><a href="contact.html">Contact Me</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Phone: <a href="tel:+911234567890">+91 12345 67890</a></p>
+                <p>Email: <a href="mailto:info@jaipurmajdur.com">info@jaipurmajdur.com</a></p>
+                <p>Jaipur, Rajasthan</p>
+                <div class="footer-social">
+                    <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2.3v-2.9h2.3V9.1c0-2.3 1.4-3.6 3.5-3.6 1 0 2 .1 2.3.1v2.6h-1.5c-1.2 0-1.5.7-1.5 1.5v1.9h3l-.4 2.9h-2.6V22A10 10 0 0 0 22 12Z" />
+                        </svg>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M7 2C4.8 2 3 3.8 3 6v12c0 2.2 1.8 4 4 4h10c2.2 0 4-1.8 4-4V6c0-2.2-1.8-4-4-4H7Zm10 2c.6 0 1 .4 1 1v1.2c0 .6-.4 1-1 1H16c-.6 0-1-.4-1-1V5c0-.6.4-1 1-1h1Zm-5 2.4A4.6 4.6 0 0 1 16.6 9 4.6 4.6 0 0 1 12 13.6 4.6 4.6 0 0 1 7.4 9 4.6 4.6 0 0 1 12 6.4Zm0 1.6a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM6 6c-.6 0-1-.4-1-1V4c0-.6.4-1 1-1h1c.6 0 1 .4 1 1v1c0 .6-.4 1-1 1H6Z" />
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M4.98 3.5A2.5 2.5 0 1 0 4.98 8.5 2.5 2.5 0 0 0 4.98 3.5Zm.02 4.9H3V21h2V8.4Zm5 0h-2V21h2v-6.1c0-1.5.5-2.4 1.7-2.4 1.2 0 1.3 1 1.3 2.5V21h2V13.2c0-3.7-2-5.4-4.7-5.4Z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-credit">
+            <p>© 2026 Leboure — Built with care.</p>
+        </div>
+    </footer>
+    <script>
+        // Read URL params and prefill contact info
+        (function () {
+            const params = new URLSearchParams(window.location.search);
+            const person = params.get('person');
+            if (!person) return;
+            const role = params.get('role') || '';
+            const exp = params.get('exp') || '';
+            const address = params.get('address') || '';
+            const phone = params.get('phone') || '';
+
+            document.getElementById('pi-name').textContent = person;
+            document.getElementById('pi-role').textContent = role;
+            document.getElementById('pi-address').textContent = address.replace(/\+/g, ' ');
+            document.getElementById('pi-exp').textContent = exp.replace(/\+/g, ' ');
+            const phoneLink = document.getElementById('pi-phone');
+            phoneLink.textContent = phone.replace(/\+/g, '');
+            phoneLink.href = phone ? 'tel:' + phone : '#';
+            document.getElementById('person-info').style.display = 'block';
+
+            // Prefill form fields if present
+            const nameInput = document.querySelector('input[name="name"]');
+            const phoneInput = document.querySelector('input[name="phone"]');
+            const serviceInput = document.querySelector('input[name="service"]');
+            if (nameInput) nameInput.value = person;
+            if (phoneInput) phoneInput.value = phone.replace(/\+/g, '');
+            if (serviceInput && role) serviceInput.value = role;
+        })();
+    </script>
+</body>
+
+</html>

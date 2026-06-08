@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Booking | Leboure</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <a class="skip" href="#main">सामग्री पर जाएँ</a>
+    <header class="site-header">
+        <div class="container">
+            <div class="brand">
+                <img src="assets/images/logo.svg" alt="Jaipur Majdur logo" class="logo">
+                <p class="tag">घर से गाड़ी तक — सब काम</p>
+            </div>
+            <nav class="nav">
+                <a href="index.html#about">About</a>
+                <a href="index.html#services">Services</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="booking.html">Booking</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 id="service-title">Book Service</h2>
+                    <p id="service-desc">Confirm your booking for the selected service.</p>
+                    <p><a class="btn" href="#booking-form">Proceed to Booking</a></p>
+                </div>
+                <div class="hero-image"><img src="assets/images/hawa-mahal-bg.jpg" alt="Book service"></div>
+            </div>
+        </section>
+
+        <section class="section container" id="booking-form">
+            <h3>Booking Details</h3>
+            <p>Complete the form to reserve your service at ₹1500 per day.</p>
+            <div class="booking-address">
+                <p><strong>Office Address:</strong></p>
+                <p>123 Jaipur Majdur Lane, Near City Center, Jaipur, Rajasthan 302001</p>
+            </div>
+            <form class="contact-form" action="#" method="post"
+                onsubmit="alert('Booking request sent (demo)'); return false;">
+                <input type="hidden" id="service-hidden" name="service" value="">
+                <label>
+                    <span>Name</span>
+                    <input type="text" name="name" required>
+                </label>
+                <label>
+                    <span>Email</span>
+                    <input type="email" name="email" required>
+                </label>
+                <label>
+                    <span>Phone</span>
+                    <input type="tel" name="phone" required>
+                </label>
+                <label>
+                    <span>Address</span>
+                    <input type="text" name="address" required>
+                </label>
+                <label>
+                    <span>Message</span>
+                    <textarea name="message" rows="5"></textarea>
+                </label>
+                <div>
+                    <button class="btn" type="submit">Submit Booking</button>
+                </div>
+                <div class="payment-group">
+                    <span>Payment Method</span>
+                    <div class="payment-options">
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="online" required>
+                            Online Payment
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="cash">
+                            Cash Payment
+                        </label>
+                    </div>
+                    <div class="online-details hidden">
+                        <span>Online Method</span>
+                        <div class="payment-options secondary">
+                            <label class="payment-option">
+                                <input type="radio" name="online-method" value="upi">
+                                UPI
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="online-method" value="card">
+                                Card
+                            </label>
+                        </div>
+                        <div class="payment-method-details hidden">
+                            <div class="method-detail upi-detail hidden">
+                                <span>Choose UPI App</span>
+                                <div class="payment-options tertiary">
+                                    <label class="payment-option">
+                                        <input type="radio" name="upi-app" value="gpay">
+                                        Google Pay
+                                    </label>
+                                    <label class="payment-option">
+                                        <input type="radio" name="upi-app" value="phonepe">
+                                        PhonePe
+                                    </label>
+                                    <label class="payment-option">
+                                        <input type="radio" name="upi-app" value="paytm">
+                                        Paytm
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="method-detail card-detail hidden">
+                                <span>Choose Card Type</span>
+                                <div class="payment-options tertiary">
+                                    <label class="payment-option">
+                                        <input type="radio" name="card-type" value="visa">
+                                        Visa
+                                    </label>
+                                    <label class="payment-option">
+                                        <input type="radio" name="card-type" value="mastercard">
+                                        MasterCard
+                                    </label>
+                                    <label class="payment-option">
+                                        <input type="radio" name="card-type" value="rupay">
+                                        RuPay
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </section>
+        <section class="section container" id="inquiry">
+            <h3>Quick Inquiry</h3>
+            <p>If you have questions before booking, send us your enquiry and we'll respond quickly.</p>
+            <form class="contact-form inquiry-form" action="#" method="post"
+                onsubmit="alert('Inquiry sent (demo)'); return false;">
+                <label>
+                    <span>Name</span>
+                    <input type="text" name="name" required>
+                </label>
+                <label>
+                    <span>Email</span>
+                    <input type="email" name="email" required>
+                </label>
+                <label>
+                    <span>Your Inquiry</span>
+                    <textarea name="inquiry" rows="5" required></textarea>
+                </label>
+                <div>
+                    <button class="btn" type="submit">Send Inquiry</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-credit">
+            <p>© 2026 Leboure — Built with care.</p>
+        </div>
+    </footer>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const service = params.get('service') || 'Local Worker';
+        document.getElementById('service-title').textContent = `Book ${service}`;
+        document.getElementById('service-desc').textContent = `Confirm your booking for ${service} at ₹1500 per day.`;
+        document.getElementById('service-hidden').value = service;
+
+        const paymentRadios = document.querySelectorAll('input[name="payment"]');
+        const onlineDetails = document.querySelector('.online-details');
+        const onlineMethods = document.querySelectorAll('input[name="online-method"]');
+        const onlineMethodDetails = document.querySelector('.payment-method-details');
+        const upiDetail = document.querySelector('.upi-detail');
+        const cardDetail = document.querySelector('.card-detail');
+        const upiApps = document.querySelectorAll('input[name="upi-app"]');
+        const cardTypes = document.querySelectorAll('input[name="card-type"]');
+
+        function updatePaymentDetails() {
+            const onlineSelected = document.querySelector('input[name="payment"]:checked')?.value === 'online';
+            onlineDetails.classList.toggle('hidden', !onlineSelected);
+            onlineMethods.forEach(input => input.required = onlineSelected);
+
+            if (!onlineSelected) {
+                onlineMethodDetails.classList.add('hidden');
+                upiDetail.classList.add('hidden');
+                cardDetail.classList.add('hidden');
+                upiApps.forEach(input => input.required = false);
+                cardTypes.forEach(input => input.required = false);
+                return;
+            }
+
+            const selectedOnline = document.querySelector('input[name="online-method"]:checked')?.value;
+            onlineMethodDetails.classList.toggle('hidden', !selectedOnline);
+            upiDetail.classList.toggle('hidden', selectedOnline !== 'upi');
+            cardDetail.classList.toggle('hidden', selectedOnline !== 'card');
+            upiApps.forEach(input => input.required = selectedOnline === 'upi');
+            cardTypes.forEach(input => input.required = selectedOnline === 'card');
+        }
+
+        paymentRadios.forEach(radio => radio.addEventListener('change', updatePaymentDetails));
+        onlineMethods.forEach(radio => radio.addEventListener('change', updatePaymentDetails));
+        updatePaymentDetails();
+    </script>
+</body>
+
+</html>
